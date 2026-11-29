@@ -5,7 +5,7 @@
     const list = document.getElementById(pager.dataset.paginate);
     const items = Array.from(list.children);
     const totalPages = Math.ceil(items.length / pageSize);
-    if (totalPages <= 1) return;
+    if (totalPages === 0) return;
 
     const previous = pager.querySelector('[data-prev]');
     const next = pager.querySelector('[data-next]');
