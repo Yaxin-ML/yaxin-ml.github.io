@@ -329,7 +329,6 @@
     grid-template-columns: 98px minmax(0, 1fr);
     gap: 1rem;
     padding: 1.08rem 1.14rem;
-    border-bottom: 1px solid var(--line);
     align-items: start;
     transition: background 0.2s ease, transform 0.2s ease;
   }
@@ -338,8 +337,8 @@
     background: linear-gradient(180deg, #fbfdff 0%, #f7fbff 100%);
   }
 
-  .news-list .news-item:last-child {
-    border-bottom: none;
+  .news-item:has(~ .news-item:not([hidden])) {
+    border-bottom: 1px solid var(--line);
   }
 
   .news-date {
