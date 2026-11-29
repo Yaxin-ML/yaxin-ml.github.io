@@ -1,0 +1,59 @@
+- date: '2026.09'
+  message: '🎉 Our work “Attention Heads are Complementary Visual Units: Mitigating Hallucinations in LVLMs via Adaptive
+    Visual Cues Focusing” is accepted by NeurIPS 2026.'
+  paper: https://neurips.cc/virtual/2026/loc/sydney/poster/149428
+  code: ''
+- date: '2026.09'
+  message: 🎉 Our work “Progressive Pseudo-label Self-balancing Towards Unsupervised Vision-Language Models Adaptation”
+    is accepted by NeurIPS 2026.
+  paper: https://neurips.cc/virtual/2026/loc/sydney/poster/150525
+  code: ''
+- date: '2026.09'
+  message: '🎉 Our work “Individuals Matter: Improving Deep Multi-View Clustering via Explicit Single-View Enhancement”
+    is accepted by NeurIPS 2026.'
+  paper: https://neurips.cc/virtual/2026/loc/sydney/poster/148868
+  code: ''
+- date: '2026.09'
+  message: 🎉 Our work “Exploiting Negative Multi-Cluster Structure in Class-Wise Embeddings for Weakly Supervised
+    Multi-Label Learning” is accepted by NeurIPS 2026.
+  paper: https://neurips.cc/virtual/2026/loc/sydney/poster/153676
+  code: ''
+- date: '2026.09'
+  message: 🎉 Our work “Language-Assisted Image Clustering Guided by Discriminative Relational Signals and Adaptive
+    Semantic Centers” is accepted by NeurIPS 2026.
+  paper: https://neurips.cc/virtual/2026/loc/sydney/poster/150976
+  code: ''
+- date: '2026.07'
+  message: 🎉 Received the Outstanding Reviewer Award from IEEE MLMC 2026.
+- date: '2026.06'
+  message: '🎉 Our work “Fragmented Text Is Insufficient for Image Representation: Fine-Grained Correspondence in
+    Multimodal Dataset Distillation” is accepted by ECCV 2026.'
+  paper: https://eccv.ecva.net/virtual/2026/poster/3895
+  code: https://github.com/yiqiqiandefanhua/P2DE
+- date: '2026.05'
+  message: '🎉 Our work “Beyond Distribution Estimation: Simplex Anchored Structural Inference Towards Universal
+    Semi-Supervised Learning” is accepted by ICML 2026.'
+  paper: https://icml.cc/virtual/2026/poster/63767
+  code: https://github.com/Yaxin-ML/SAGE
+- date: '2026.01'
+  message: '🎉 Our work “Samples Are Not Equal: A Sample Selection Approach for Deep Clustering” is accepted by ICLR
+    2026.'
+  paper: https://iclr.cc/virtual/2026/poster/10009380
+  code: https://github.com/notoaudrey/Samples-Are-Not-Equal
+- date: '2025.11'
+  message: '🎉 Our work “DiCaP: Distribution-Calibrated Pseudo-labeling for Semi-Supervised Multi-Label Learning”
+    is accepted by AAAI 2026.'
+  paper: https://ojs.aaai.org/index.php/AAAI/article/view/39302
+  code: https://github.com/hb-studying/DiCaP
+- date: '2025.10'
+  message: 🎉 Received the National Scholarship for Ph.D. students.
+- date: '2025.09'
+  message: '🎉 Our work “Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised
+    Learning” is accepted by NeurIPS 2025.'
+  paper: https://neurips.cc/virtual/2025/loc/san-diego/poster/116160
+  code: https://github.com/Yaxin-ML/CPG
+- date: '2025.05'
+  message: '🎉 Our work “A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning” is
+    accepted by ICML 2025.'
+  paper: https://icml.cc/virtual/2025/poster/44441
+  code: https://github.com/Yaxin-ML/Meta-Expert
