@@ -1,0 +1,47 @@
+<div class="stats-wrap">
+  <div class="stats-card">
+    <div class="stats-card-head stats-card-head-top">
+      <div class="stats-card-title">Papers</div>
+      <div class="stats-card-subtitle">By venue</div>
+    </div>
+    <div id="all-papers-chart" class="stats-chart"></div>
+  </div>
+
+  <div class="stats-summary-card">
+    <div class="stats-card-head stats-card-head-top">
+      <div class="stats-card-title">Statistics</div>
+      <div class="stats-card-subtitle">Publication overview</div>
+    </div>
+
+    <div class="stats-metric-grid">
+      <div class="stats-metric-item">
+        <span class="stats-metric-label">CCF A</span>
+        <span class="stats-metric-value">11</span>
+      </div>
+      <div class="stats-metric-item">
+        <span class="stats-metric-label">CCF B</span>
+        <span class="stats-metric-value">2</span>
+      </div>
+      <div class="stats-metric-item">
+        <span class="stats-metric-label">Conference</span>
+        <span class="stats-metric-value">12</span>
+      </div>
+      <div class="stats-metric-item">
+        <span class="stats-metric-label">Journal</span>
+        <span class="stats-metric-value">1</span>
+      </div>
+    </div>
+
+    <div class="stats-yearly-wrap">
+      <div class="stats-mini-chart-frame">
+        <div class="stats-yearly-title">Papers per year</div>
+        <div id="yearly-papers-chart" class="stats-mini-chart"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js"></script>
+<script>
+{% include home/charts.js %}
+</script>

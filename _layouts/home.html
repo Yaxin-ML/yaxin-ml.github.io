@@ -1,0 +1,38 @@
+---
+layout: compress
+---
+<!doctype html>
+<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
+  <head>
+    {% include head.html %}
+  </head>
+  <body>
+    <div class="masthead">
+      <div class="masthead__inner-wrap">
+        <div class="masthead__menu">
+          <nav id="site-nav" class="greedy-nav">
+            <ul class="visible-links">
+              <li class="masthead__menu-item masthead__menu-item--lg persist"><a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+
+    <div id="main" role="main">
+      <div class="sidebar sticky">{% include author-profile.html %}</div>
+      <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+        <div class="page__inner-wrap">
+          <header><h1 class="page__title" itemprop="headline">{{ page.title }}</h1></header>
+          <section class="page__content" itemprop="text">{{ content }}</section>
+          <footer class="page__meta"></footer>
+        </div>
+      </article>
+    </div>
+
+    <div class="page__footer">
+      <footer>{% include footer.html %}</footer>
+    </div>
+    <script type="module" src="{{ '/assets/js/layout.js' | relative_url }}"></script>
+  </body>
+</html>

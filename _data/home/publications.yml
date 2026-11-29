@@ -1,0 +1,73 @@
+- heading: Conference Papers
+  papers:
+  - image: ./images/SAGE.svg
+    kind: Conference
+    rank: CCF A
+    year: '2026'
+    venue: International Conference on Machine Learning (ICML), 2026.
+    title: 'Beyond Distribution Estimation: Simplex Anchored Structural Inference Towards Universal Semi-Supervised
+      Learning.'
+    authors:
+    - Yaxin Hou
+    - Jun Ma
+    - Hanyang Li
+    - Bo Han
+    - Jie Yu
+    - Yuheng Jia
+    paper: https://icml.cc/virtual/2026/poster/63767
+    code: https://github.com/Yaxin-ML/SAGE
+  - image: ./images/CPG.svg
+    kind: Conference
+    rank: CCF A
+    year: '2025'
+    venue: Annual Conference on Neural Information Processing Systems (NeurIPS), 2025.
+    title: 'Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised
+      Learning.'
+    authors:
+    - Yaxin Hou
+    - Bo Han
+    - Yuheng Jia
+    - Hui Liu
+    - Junhui Hou
+    paper: https://neurips.cc/virtual/2025/loc/san-diego/poster/116160
+    code: https://github.com/Yaxin-ML/CPG
+  - image: ./images/Meta-Expert.svg
+    kind: Conference
+    rank: CCF A
+    year: '2025'
+    venue: International Conference on Machine Learning (ICML), 2025.
+    title: 'A Square Peg in a Square Hole: Meta-Expert for Long-Tailed Semi-Supervised Learning.'
+    authors:
+    - Yaxin Hou
+    - Yuheng Jia
+    paper: https://icml.cc/virtual/2025/poster/44441
+    code: https://github.com/Yaxin-ML/Meta-Expert
+  - image: ./images/QAST.svg
+    kind: Conference
+    rank: CCF A
+    year: '2023'
+    venue: AAAI Conference on Artificial Intelligence (AAAI), 2023.
+    title: Quality-Aware Self-Training on Differentiable Synthesis of Rare Relational Data.
+    authors:
+    - Chongsheng Zhang
+    - Yaxin Hou
+    - Ke Chen
+    - Shuang Cao
+    - Gaojuan Fan
+    - Ji Liu
+    paper: https://ojs.aaai.org/index.php/AAAI/article/view/25811
+    code: https://github.com/Yaxin-ML/QAST
+- heading: Journal Papers
+  papers:
+  - image: ./images/imFTP.svg
+    kind: Journal
+    rank: CCF B
+    year: '2024'
+    venue: Information Sciences (Inf. Sci.), 2024.
+    title: 'imFTP: Deep Imbalance Learning via Fuzzy Transition and Prototypical Learning.'
+    authors:
+    - Yaxin Hou
+    - Weiping Ding
+    - Chongsheng Zhang
+    paper: https://www.sciencedirect.com/science/article/pii/S002002552400985X
+    code: https://github.com/Yaxin-ML/imFTP

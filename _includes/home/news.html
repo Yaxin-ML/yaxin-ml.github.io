@@ -1,0 +1,11 @@
+<div class="news-box">
+  <ul class="news-list" id="news-list">
+{% for item in site.data.home.news %}
+    <li class="news-item">
+      <div class="news-date">{{ item.date }}</div>
+      <div class="news-content">{{ item.message | escape }}{% if item.paper %}<span class="news-links"><a class="news-btn" href="{{ item.paper | escape }}" target="_blank">📄 Paper</a><a class="news-btn secondary" href="{{ item.code | escape }}" target="_blank">💻 Code</a></span>{% endif %}</div>
+    </li>
+{% endfor %}
+  </ul>
+</div>
+{% include home/pager.html prefix="news" label="News" %}

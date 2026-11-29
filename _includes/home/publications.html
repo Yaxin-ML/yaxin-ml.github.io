@@ -1,0 +1,29 @@
+<div class="section-note">
+  Papers are listed in descending order by year of publication. For a full list, please visit my <a href="https://scholar.google.com.hk/citations?hl=zh-CN&user=-0IuShsAAAAJ">Google Scholar</a> page.
+</div>
+
+{% for group in site.data.home.publications %}
+<div class="subheading">{{ group.heading | escape }}</div>
+{% assign pager_prefix = 'papers-' | append: forloop.index %}
+<div class="pub-list" id="{{ pager_prefix }}-list">
+{% for paper in group.papers %}
+  <div class="pub-card">
+    <div class="pub-thumb">
+      <div class="paper-badge">{{ paper.rank }}</div>
+      <img src="{{ paper.image | escape }}" alt="Publication Image">
+    </div>
+    <div>
+      <div class="pub-tags"><span class="pub-tag">{{ paper.kind }}</span><span class="pub-tag">{{ paper.rank }}</span><span class="pub-tag">{{ paper.year }}</span></div>
+      <div class="pub-meta">{{ paper.venue | escape }}</div>
+      <div class="pub-title">{{ paper.title | escape }}</div>
+      <div class="pub-authors">{% for author in paper.authors %}{% if author == 'Yaxin Hou' %}<strong style="color:#111827;">{{ author }}</strong>{% else %}{{ author | escape }}{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}.</div>
+      <div class="pub-links">
+        <a class="pub-btn" href="{{ paper.paper | escape }}" target="_blank">📄 Paper</a>
+        <a class="pub-btn secondary" href="{{ paper.code | escape }}" target="_blank">💻 Code</a>
+      </div>
+    </div>
+  </div>
+{% endfor %}
+</div>
+{% include home/pager.html prefix=pager_prefix label=group.heading %}
+{% endfor %}
