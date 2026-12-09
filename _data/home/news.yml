@@ -2,17 +2,17 @@
   message: '🎉 Our work “Attention Heads are Complementary Visual Units: Mitigating Hallucinations in LVLMs via Adaptive
     Visual Cues Focusing” is accepted by NeurIPS 2026.'
   paper: https://neurips.cc/virtual/2026/loc/sydney/poster/149428
-  code: ''
+  code: 'https://github.com/huazhenglin2003/VerDA'
 - date: '2026.09'
   message: 🎉 Our work “Progressive Pseudo-label Self-balancing Towards Unsupervised Vision-Language Models Adaptation”
     is accepted by NeurIPS 2026.
   paper: https://neurips.cc/virtual/2026/loc/sydney/poster/150525
-  code: ''
+  code: 'https://github.com/siqin-seu/PPSB-NeurIPS-26'
 - date: '2026.09'
   message: '🎉 Our work “Individuals Matter: Improving Deep Multi-View Clustering via Explicit Single-View Enhancement”
     is accepted by NeurIPS 2026.'
   paper: https://neurips.cc/virtual/2026/loc/sydney/poster/148868
-  code: ''
+  code: 'https://github.com/l-h-y168/EVE'
 - date: '2026.09'
   message: 🎉 Our work “Exploiting Negative Multi-Cluster Structure in Class-Wise Embeddings for Weakly Supervised
     Multi-Label Learning” is accepted by NeurIPS 2026.
@@ -22,7 +22,7 @@
   message: 🎉 Our work “Language-Assisted Image Clustering Guided by Discriminative Relational Signals and Adaptive
     Semantic Centers” is accepted by NeurIPS 2026.
   paper: https://neurips.cc/virtual/2026/loc/sydney/poster/150976
-  code: ''
+  code: 'https://github.com/Mm077/LAIC-DRS-ASC'
 - date: '2026.07'
   message: 🎉 Received the Outstanding Reviewer Award from IEEE MLMC 2026.
 - date: '2026.06'
