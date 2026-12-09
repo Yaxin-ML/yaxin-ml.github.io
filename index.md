@@ -23,7 +23,7 @@ redirect_from:
 
 {% include home/statistics.html %}
 
-### 📝 Publications
+### 📝 Selected Publications
 
 {% include home/publications.html %}
 
