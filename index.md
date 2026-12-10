@@ -35,7 +35,7 @@ redirect_from:
 
 {% include home/services.html %}
 
-### 🏆 Honors & Awards
+### 🏆 Awards
 
 {% include home/awards.html %}
 
