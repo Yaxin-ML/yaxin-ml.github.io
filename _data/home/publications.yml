@@ -1,6 +1,6 @@
 - heading: Conference Papers
   papers:
-  - image: ./images/SAGE.svg
+  - image: ./images/SAGE.png
     kind: Conference
     rank: CCF A
     year: '2026'
@@ -16,7 +16,7 @@
     - Yuheng Jia
     paper: https://icml.cc/virtual/2026/poster/63767
     code: https://github.com/Yaxin-ML/SAGE
-  - image: ./images/CPG.svg
+  - image: ./images/CPG.png
     kind: Conference
     rank: CCF A
     year: '2025'
@@ -31,7 +31,7 @@
     - Junhui Hou
     paper: https://neurips.cc/virtual/2025/loc/san-diego/poster/116160
     code: https://github.com/Yaxin-ML/CPG
-  - image: ./images/Meta-Expert.svg
+  - image: ./images/Meta-Expert.png
     kind: Conference
     rank: CCF A
     year: '2025'
@@ -42,7 +42,7 @@
     - Yuheng Jia
     paper: https://icml.cc/virtual/2025/poster/44441
     code: https://github.com/Yaxin-ML/Meta-Expert
-  - image: ./images/QAST.svg
+  - image: ./images/QAST.png
     kind: Conference
     rank: CCF A
     year: '2023'
@@ -59,7 +59,7 @@
     code: https://github.com/Yaxin-ML/QAST
 - heading: Journal Papers
   papers:
-  - image: ./images/imFTP.svg
+  - image: ./images/imFTP.png
     kind: Journal
     rank: CCF B
     year: '2024'
