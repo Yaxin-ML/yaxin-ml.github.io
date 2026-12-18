@@ -62,7 +62,7 @@
           left: 'center',
           top: '40%',
           style: {
-            text: '13',
+            text: '14',
             textAlign: 'center',
             textVerticalAlign: 'middle',
             fill: '#0f172a',
