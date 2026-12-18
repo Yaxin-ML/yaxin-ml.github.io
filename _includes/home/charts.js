@@ -11,7 +11,7 @@
   );
 
   const allPapersData = [
-    { value: 1, name: 'ICLR' },
+    { value: 2, name: 'ICLR' },
     { value: 1, name: 'ECCV' },
     { value: 6, name: 'NeurIPS' },
     { value: 2, name: 'ICML' },
@@ -23,7 +23,8 @@
     { year: '2023', value: 1 },
     { year: '2024', value: 1 },
     { year: '2025', value: 2 },
-    { year: '2026', value: 9 }
+    { year: '2026', value: 9 },
+    { year: '2027', value: 1 }
   ];
 
   function buildPieOption() {
