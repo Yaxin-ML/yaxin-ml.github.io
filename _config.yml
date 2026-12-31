@@ -1,0 +1,48 @@
+lang: en
+locale: en-US
+title: Yaxin Hou
+name: Yaxin Hou
+description: Ph.D. student of Southeast University
+url: https://yaxin-ml.github.io
+baseurl: ''
+repository: Yaxin-ML/yaxin-ml.github.io
+
+author:
+  avatar: Profile.png
+  name: Yaxin Hou
+  pronouns: He/Him
+  bio: Man proposes, god disposes.
+  location: Nanjing, Jiangsu, China
+  employer: Southeast University
+  email: yaxin@seu.edu.cn
+  googlescholar: https://scholar.google.com.hk/citations?hl=zh-CN&user=-0IuShsAAAAJ
+  orcid: https://orcid.org/0009-0005-3108-1602
+  github: Yaxin-ML
+
+encoding: utf-8
+timezone: Etc/UTC
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  entity_output: as_char
+
+plugins:
+  - jekyll-redirect-from
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+compress_html:
+  clippings: all
+  endings: []
+  startings: []
+  comments: []
+  blanklines: false
+  profile: false
+  ignore:
+    envs: [development]

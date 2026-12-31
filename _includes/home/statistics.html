@@ -1,0 +1,45 @@
+{% assign stats = site.data.home.statistics %}
+<div class="stats-wrap">
+  <div class="stats-card">
+    <div class="stats-card-head">
+      <div class="stats-card-title">{{ stats.venue_chart.title | escape }}</div>
+      <div class="stats-card-subtitle">{{ stats.venue_chart.subtitle | escape }}</div>
+    </div>
+    <div id="all-papers-chart" class="stats-chart"></div>
+  </div>
+
+  <div class="stats-summary-card">
+    <div class="stats-card-head">
+      <div class="stats-card-title">{{ stats.summary.title | escape }}</div>
+      <div class="stats-card-subtitle">{{ stats.summary.subtitle | escape }}</div>
+    </div>
+
+    <div class="stats-metric-grid">
+      {% for metric in stats.summary.metrics %}
+      <div class="stats-metric-item">
+        <span class="stats-metric-label">{{ metric.label | escape }}</span>
+        <span class="stats-metric-value">{{ metric.value }}</span>
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="stats-mini-chart-frame">
+      <div class="stats-yearly-title">{{ stats.yearly_chart.title | escape }}</div>
+      <div id="yearly-papers-chart" class="stats-mini-chart"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+  (function () {
+    const library = document.createElement('script');
+    library.src = 'https://cdn.jsdelivr.net/npm/echarts@5/dist/echarts.min.js';
+    library.async = true;
+    library.addEventListener('load', function () {
+      const venues = {{ stats.venue_chart.venues | jsonify | replace: '<', '\u003c' }};
+      const yearlyPapersData = {{ stats.yearly_chart.years | jsonify | replace: '<', '\u003c' }};
+      {% include inline/charts.js %}
+    });
+    document.head.appendChild(library);
+  })();
+</script>

@@ -1,0 +1,28 @@
+venue_chart:
+  title: Papers
+  subtitle: By venue
+  venues:
+    - { name: ICLR, value: 2, color: '#245B92' }
+    - { name: ECCV, value: 1, color: '#5285B5' }
+    - { name: NeurIPS, value: 6, color: '#739DCC' }
+    - { name: ICML, value: 2, color: '#479A9E' }
+    - { name: AAAI, value: 2, color: '#8B91BF' }
+    - { name: Inf. Sci., value: 1, color: '#A9BFD6' }
+
+summary:
+  title: Statistics
+  subtitle: Publication overview
+  metrics:
+    - { group: rank, label: CCF A, value: 12 }
+    - { group: rank, label: CCF B, value: 2 }
+    - { group: type, label: Conference, value: 13 }
+    - { group: type, label: Journal, value: 1 }
+
+yearly_chart:
+  title: Papers per year
+  years:
+    - { year: '2023', value: 1 }
+    - { year: '2024', value: 1 }
+    - { year: '2025', value: 2 }
+    - { year: '2026', value: 9 }
+    - { year: '2027', value: 1 }

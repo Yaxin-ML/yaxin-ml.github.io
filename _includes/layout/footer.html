@@ -1,0 +1,13 @@
+{% assign footer = site.data.footer -%}
+<ul>
+  <li><strong>Follow:</strong></li>
+  <li><a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+</ul>
+
+<div>
+  &copy; {{ site.time | date: '%Y' }} {{ site.name | escape }}
+  {% if site.author.email != '' %}◦ <a href="mailto:{{ site.author.email | escape }}">{{ site.author.email | escape }}</a>{% endif %}
+  ◦ <a href="{{ site.author.googlescholar | escape }}">{{ footer.scholar_label | escape }}</a>
+  ◦ <a href="https://github.com/{{ site.repository | escape }}">{{ footer.source_label | escape }}</a><br />
+  {{ footer.updated_label | escape }} {{ "now" | date: footer.date_format }}
+</div>

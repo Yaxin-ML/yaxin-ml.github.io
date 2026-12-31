@@ -1,0 +1,50 @@
+---
+layout: compress
+---
+<!doctype html>
+<html lang="{{ site.lang | escape }}">
+  <head>
+    {% include layout/head.html %}
+    <script>document.documentElement.classList.add('paging-pending');</script>
+    <style>
+      {% include inline/home.css %}
+      /* Match the first page while the HTML is still arriving. */
+      .paging-pending :is(.news-list, .pub-list) > :nth-child(n+{{ page.page_size | plus: 1 }}) { display: none; }
+      .paging-pending .news-item:nth-child({{ page.page_size }}) { border-bottom: 0; }
+      .paging-pending .news-pagination[hidden] { display: flex !important; visibility: hidden; }
+    </style>
+  </head>
+  <body id="top">
+    {% include layout/icons.html %}
+    <header class="masthead">
+      <nav class="masthead__inner-wrap" id="site-nav" aria-label="Main navigation">
+        <a class="site-name" href="#top">{{ site.title | escape }}</a>
+        <button class="site-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="site-links">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+        <div id="site-links">
+          {% for block in site.data.home.sections %}
+          <a href="#{{ block.id }}">{{ block.nav | escape }}</a>
+          {% endfor %}
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <aside class="sidebar">{% include layout/author-profile.html %}</aside>
+      <article>{{ content }}</article>
+    </main>
+
+    <a href="#top" class="back-top" aria-label="Back to top" hidden><svg class="icon" aria-hidden="true"><use href="#i-up"></use></svg></a>
+    <dialog id="figure-viewer" aria-labelledby="figure-caption">
+      <header>
+        <div id="figure-caption"></div>
+        <button type="button" class="viewer-close" aria-label="Close image"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+      </header>
+      <div class="figure-canvas"><img alt=""></div>
+    </dialog>
+    <div class="page__footer"><footer>{% include layout/footer.html %}</footer></div>
+    <script defer src="{{ '/assets/js/layout.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>
+  </body>
+</html>

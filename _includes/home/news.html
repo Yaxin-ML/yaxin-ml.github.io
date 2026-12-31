@@ -1,0 +1,22 @@
+<div class="news-box">
+  <ul class="news-list" id="news-list" aria-labelledby="heading-{{ block.id }}">
+    {% for item in site.data.home.news %}
+    <li class="news-item">
+      <div class="news-date">{{ item.date }}</div>
+      <div class="news-content">{{ item.message | escape }}
+        {%- if item.type == 'paper' -%}
+          {%- assign paper_url = item.paper | strip -%}
+          {%- assign code_url = item.code | strip -%}
+          {%- if paper_url != '' or code_url != '' -%}
+          <span class="news-links">
+            {% if paper_url != '' %}<a class="news-btn" href="{{ paper_url | escape }}" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-publications"></use></svg>Paper</a>{% endif %}
+            {% if code_url != '' %}<a class="news-btn" href="{{ code_url | escape }}" target="_blank"><svg class="icon" aria-hidden="true"><use href="#i-code"></use></svg>Code</a>{% endif %}
+          </span>
+          {%- endif -%}
+        {%- endif -%}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+{% include components/pager.html prefix="news" label=block.name count=site.data.home.news.size %}

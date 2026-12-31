@@ -1,0 +1,35 @@
+- id: profile
+  name: About Me
+  nav: Profile
+  icon: profile
+  file: profile
+- id: news
+  name: News
+  nav: News
+  icon: news
+  file: news
+- id: selected-publications
+  name: Selected Publications
+  nav: Publications
+  icon: publications
+  file: publications
+- id: publication-statistics
+  name: Publication Statistics
+  nav: Statistics
+  icon: statistics
+  file: statistics
+- id: professional-services
+  name: Professional Services
+  nav: Services
+  icon: services
+  file: services
+- id: awards
+  name: Awards
+  nav: Awards
+  icon: awards
+  file: awards
+- id: contact
+  name: Contact
+  nav: Contact
+  icon: contact
+  file: contact

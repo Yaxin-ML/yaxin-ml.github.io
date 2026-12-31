@@ -1,0 +1,22 @@
+subtitle: Ph.D. Student · Machine Learning · Southeast University
+introduction: >-
+  I am currently a Ph.D. student at Southeast University, under the supervision of
+  [**Prof. Yuheng Jia**](https://jyh-learning.github.io).
+  I received my M.S. degree from Henan University in 2023, under the supervision of
+  [**Prof. Chongsheng Zhang**](https://cs.henu.edu.cn/info/1273/5566.htm).
+  Before that, I obtained my B.S. degree in 2020 from Henan University of Engineering.
+  My research interests lie in machine learning, with a focus on long-tailed learning, weakly supervised learning, and vision-language models.
+interests:
+  - Long-Tailed Learning
+  - Weakly Supervised Learning
+  - Vision-Language Models
+logos:
+  - name: Southeast University
+    image: ./images/SEU.svg
+    url: https://www.seu.edu.cn
+  - name: School of Computer Science and Engineering
+    image: ./images/CS.png
+    url: https://cse.seu.edu.cn
+  - name: Pattern Learning and Mining Lab
+    image: ./images/PALM.png
+    url: https://www.palmlab.cn

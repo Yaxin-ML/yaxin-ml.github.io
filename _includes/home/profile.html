@@ -1,0 +1,20 @@
+{% assign profile = site.data.home.profile %}
+<div class="hero">
+  <div class="hero-text">
+    <div class="hero-subtitle">{{ profile.subtitle | escape }}</div>
+    {{ profile.introduction | markdownify }}
+    <div class="hero-links">
+      {% for interest in profile.interests %}
+      <span class="hero-chip">{{ interest | escape }}</span>
+      {% endfor %}
+    </div>
+  </div>
+
+  <div class="logo-panel">
+    {% for logo in profile.logos %}
+    <a href="{{ logo.url | escape }}" target="_blank">
+      <img src="{{ logo.image | escape }}" alt="{{ logo.name | escape }}" title="{{ logo.name | escape }}">
+    </a>
+    {% endfor %}
+  </div>
+</div>

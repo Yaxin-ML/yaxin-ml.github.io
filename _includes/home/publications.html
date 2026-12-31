@@ -1,0 +1,15 @@
+{% assign publications = site.data.home.publications %}
+<div class="section-note">
+  {{ publications.note.before_link | escape }} <a href="{{ site.author.googlescholar | escape }}">{{ publications.note.link_label | escape }}</a> {{ publications.note.after_link | escape }}
+</div>
+
+{% for group in publications.groups %}
+<h3 class="subheading" id="{{ group.id }}-heading">{{ group.heading | escape }}</h3>
+<div class="pub-list" id="{{ group.id }}-list" aria-labelledby="{{ group.id }}-heading">
+  {% for key in group.papers %}
+    {% assign entry = site.data.home.papers[key] %}
+    {% include components/paper.html paper=entry %}
+  {% endfor %}
+</div>
+{% include components/pager.html prefix=group.id label=group.heading count=group.papers.size %}
+{% endfor %}

@@ -1,0 +1,38 @@
+- heading: Conference Reviewer
+  items:
+    - name: The British Machine Vision Conference
+      abbreviation: BMVC
+      years: '2026'
+    - name: The European Conference on Computer Vision
+      abbreviation: ECCV
+      years: '2026'
+    - name: The International Conference on Machine Learning
+      abbreviation: ICML
+      years: '2026'
+    - name: The International Conference on Learning Representations
+      abbreviation: ICLR
+      years: '2027'
+    - name: The IEEE/CVF Conference on Computer Vision and Pattern Recognition
+      abbreviation: CVPR
+      years: '2026'
+    - name: The Annual Conference on Neural Information Processing Systems
+      abbreviation: NeurIPS
+      years: '2025-2026'
+    - name: The IEEE International Symposium on Machine Learning and Media Computing
+      abbreviation: MLMC
+      years: '2025-2026'
+
+- heading: Journal Reviewer
+  items:
+    - name: Pattern Recognition
+      abbreviation: PR
+      years: ''
+    - name: IEEE Transactions on Multimedia
+      abbreviation: TMM
+      years: ''
+    - name: Transactions on Machine Learning Research
+      abbreviation: TMLR
+      years: ''
+    - name: International Journal of Machine Learning and Cybernetics
+      abbreviation: IJMLC
+      years: ''

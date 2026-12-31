@@ -1,0 +1,35 @@
+- heading: Scholarships
+  items:
+    - name: National Scholarship
+      years: '2025'
+      organization: The Chinese Ministry of Education
+    - name: Master's Academic Scholarship
+      years: '2020'
+      organization: The Henan Department of Education
+    - name: National Encouragement Scholarship
+      years: '2017 and 2019'
+      organization: The Henan Department of Education
+
+- heading: Honors
+  items:
+    - name: Special Prize
+      years: '2026'
+      organization: China Youth Science and Technology Innovation Challenge
+    - name: Outstanding Reviewer Award
+      years: '2026'
+      organization: IEEE International Symposium on Machine Learning and Media Computing
+    - name: Outstanding Communist Party Member
+      years: '2026'
+      organization: Southeast University
+    - name: Merit Graduate Student
+      years: '2025-2026'
+      organization: Southeast University
+    - name: Outstanding Graduate Student
+      years: '2023'
+      organization: Henan University
+    - name: Outstanding Graduate
+      years: '2020'
+      organization: The Henan Department of Education
+    - name: Merit Student
+      years: '2020'
+      organization: The Henan Department of Education

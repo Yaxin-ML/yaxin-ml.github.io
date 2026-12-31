@@ -1,0 +1,9 @@
+{% assign contact = site.data.home.contact %}
+<div class="contact-card">
+  <div>{{ contact.address | escape }}</div>
+  <div class="map-shell">
+    <div>
+      <script async type="text/javascript" id="{{ contact.map.id | escape }}" src="{{ contact.map.src | escape }}"></script>
+    </div>
+  </div>
+</div>

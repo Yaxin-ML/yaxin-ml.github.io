@@ -1,0 +1,16 @@
+note:
+  before_link: Papers are listed in descending order by year of publication. For a full list, please visit my
+  link_label: Google Scholar
+  after_link: page.
+groups:
+  - id: papers-1
+    heading: Conference Papers
+    papers:
+      - SAGE
+      - CPG
+      - Meta-Expert
+      - QAST
+  - id: papers-2
+    heading: Journal Papers
+    papers:
+      - imFTP

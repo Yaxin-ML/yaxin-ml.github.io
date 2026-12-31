@@ -1,0 +1,10 @@
+{% for group in site.data.home.awards %}
+<h3 class="subheading">{{ group.heading | escape }}</h3>
+<div class="info-card">
+  <ul>
+    {% for item in group.items %}
+    <li>{{ item.name | escape }} ({{ item.years | escape }}, {{ item.organization | escape }}).</li>
+    {% endfor %}
+  </ul>
+</div>
+{% endfor %}
